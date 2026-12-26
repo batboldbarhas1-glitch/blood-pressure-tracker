@@ -1,0 +1,43 @@
+# Blood Pressure Tracker
+
+A bilingual blood pressure monitoring application
+built with Python and Streamlit.
+
+## Features
+
+- Multiple user profiles
+- Blood pressure recording
+- Heart rate tracking
+- Measurement history
+- Blood pressure charts
+- Mongolian and English languages
+- SQLite database
+
+## Technologies
+
+- Python
+- Streamlit
+- SQLite
+- Pandas
+- Plotly
+
+## Installation
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run application:
+
+streamlit run app.py
+
+## Languages
+
+- Mongolian
+- English
+
+## Disclaimer
+
+This application is for recording and monitoring
+purposes only. It does not replace professional
+medical diagnosis or treatment.
